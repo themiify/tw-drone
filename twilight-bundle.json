@@ -2800,16 +2800,18 @@
             "path": "templates.main-drone-template",
             "category_id": "569758432",
             "primary_color": "",
-            "thumbnail": "templates-thumbs/main-drone-template.png",
-            "is_default": true
+            "thumbnail": "https://cdn.assets.salla.network/previews/3e0pfemtyc6n/assets/dbda0d25eca26bf2469b713cdfae2dc9a69ea51ff4c80e5b42dbe1af94ed7764/templates-thumbs/main-drone-template.png",
+            "is_default": true,
+            "public_preview_url": "https://salla.design/preview/s/3e0pfemtyc6n/main-drone-template"
         },
         {
             "id": "281843f2-1cfb-4ce9-8c2b-b048582724db",
             "path": "templates.main-drone-template2",
             "category_id": "570785420",
             "primary_color": "",
-            "thumbnail": "templates-thumbs/main-drone-template2.png",
-            "is_default": false
+            "thumbnail": "https://cdn.assets.salla.network/previews/3e0pfemtyc6n/assets/dbda0d25eca26bf2469b713cdfae2dc9a69ea51ff4c80e5b42dbe1af94ed7764/templates-thumbs/main-drone-template2.png",
+            "is_default": false,
+            "public_preview_url": "https://salla.design/preview/s/3e0pfemtyc6n/main-drone-template2"
         }
     ]
 }
